@@ -52,7 +52,7 @@ def main():
 
     print(f"Loading data from {args.data} ...")
     df = pd.read_csv(args.data)
-    # Ensure article_id exists for indexing
+    # Ensure article_id exists for indexing 
     if "article_id" not in df.columns:
         raise ValueError("Expected 'article_id' column not found in dataset.")
 
